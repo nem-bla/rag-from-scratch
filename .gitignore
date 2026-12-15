@@ -1,0 +1,10 @@
+# made by step 1 and step 2
+data/chunks.json
+data/vectors.npy
+
+venv/
+.venv/
+__pycache__/
+.env
+.DS_Store
+._*
