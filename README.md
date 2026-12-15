@@ -2,7 +2,7 @@
 
 A small RAG system in plain Python, plus a test with 100 questions to find out if it actually works.
 
-This is the code from my YouTube video "Build a RAG system from scratch (and prove it works)". Every step is one short file.
+This is the code from my YouTube video, [Build a RAG System with Evals and Reranking in 7 Minutes](https://www.youtube.com/watch?v=PFtU_XxCrf8). Every step is one short file.
 
 | File | What it does |
 |---|---|
