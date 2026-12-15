@@ -81,3 +81,7 @@ This tests the search, not the final answers. If a question has more than one ri
 - The docs and the 100 questions come from [Anthropic's cookbook](https://github.com/anthropics/claude-cookbooks/tree/main/capabilities/retrieval_augmented_generation), under the MIT license in `data/LICENSE-anthropic-cookbooks.txt`. The docs are an older copy, so use the [current docs](https://platform.claude.com/docs) for real work.
 - Embedding model: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
 - Reranker: [ms-marco-MiniLM-L6-v2](https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2)
+
+## License
+
+My code is MIT licensed, so use it however you like. The docs and questions in `data/` are Anthropic's, also MIT.
